@@ -1,0 +1,3 @@
+# Charte commune EPS · AEFE Europe du Sud-Est
+
+Avant de produire une application, une présentation ou un document EPS pour Cédric, lire README.md (règles et choix de charte) puis charte-artefacts-eps-aefe.md (socle CSS et gabarit HTML). Les logos sont dans logos/, utilisables en ligne à l'adresse https://eps-zese.github.io/outil-charte/logos/...
